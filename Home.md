@@ -1,0 +1,19 @@
+Welcome to the IS5400-Fall2015 wiki! This is for "Medical Literacy", taught in Fall 2015 at Cornell Tech.
+
+All Cornell Tech masters students are welcome to enroll. In particular, students interested in possible projects with Weill Cornell, including workstudy opportunities, are strongly encouraged to attend.
+
+This course will cover common medical terminology, an overview of anatomy and pathology, and an in-depth treatment of a few common diseases and some of the most important classes of medications. Lectures will be given by physicians from Weill Cornell's Department of Radiology.
+
+**Instructors**:
+* Ramin Zabih, rdz@cs.cornell.edu, is the listed course instructor
+* Shy Shoham, sshoham@bm.technion.ac.il, will teach the second half of most lectures
+
+**Physician instructors**: The lectures will be given by the following physicians or their colleagues:
+* Lily Belfi, MD
+* Gary Dorfman, MD
+* Keith Hentel, MD
+* George Shih, MD
+
+
+
+
