@@ -23,4 +23,5 @@ This course will cover common medical terminology, an overview of anatomy and pa
 
 ## Logistics
 
+IS5400 meets weekly on Mondays from 4:30 to 6:30 in the afternoon, with a short break in the middle. The first class session will be on 8/31/15.
 
