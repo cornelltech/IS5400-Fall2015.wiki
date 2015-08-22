@@ -1,5 +1,6 @@
-MedTech Lectures				
-Mondays, 4p-6p @ Google Chelsea				
+## Lectures				
+
+Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea				
 				
 - Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease			          
 
