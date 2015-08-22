@@ -10,7 +10,7 @@ This course will cover common medical terminology, an overview of anatomy and pa
 
 **Instructors**:
 * Ramin Zabih, rdz@cs.cornell.edu, is the official instructor and has overall responsibility
-* Shy Shoham, sshoham@bm.technion.ac.il, will teach the second half of most lectures
+* Shy Shoham, sshoham@bm.technion.ac.il, is the co-instructor
 
 **Physician instructors**: The lectures will be given by the following physicians or their colleagues:
 * Lily Belfi, MD
