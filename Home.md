@@ -29,4 +29,4 @@ There will be regular multiple-choice homework assignments, as well as a free-fo
 
 ## Topics
 
-A partial list of the main topics include: the cardiovascular & pulmonary systems, the endocrine system, the gastrointestinal system, the nervous system, pediatric issues, and DNA. The lecture schedule is [here](https://github.com/cornelltech/IS5400-Fall2015/wiki/Lecture-Schedule)
+A partial list of the main topics include: the cardiovascular & pulmonary systems, the endocrine system, the gastrointestinal system, hematology, the nervous system, and pediatric issues. The lecture schedule is [here](https://github.com/cornelltech/IS5400-Fall2015/wiki/Lecture-Schedule)
