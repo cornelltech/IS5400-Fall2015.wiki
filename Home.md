@@ -25,7 +25,7 @@ This course will cover common medical terminology, an overview of anatomy and pa
 
 IS5400 meets weekly on Mondays from 4:30 to 6:30 in the afternoon, with a short break in the middle. The first class session will be on 8/31/15. Note that due to Cornell holidays there is no class on 9/7 or 10/12.
 
-There will be regular multiple-choice homework assignments, as well as a free-form final project that the students should do in pairs. There are no exams.
+There will be regular homework assignments, as well as a free-form final project that the students should do in pairs. There are no exams.
 
 ## Topics
 
