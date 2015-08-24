@@ -2,11 +2,11 @@
 
 Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea				
 				
-- Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease			          
+- Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease (Dorfman); Multi-system Trauma (Hentel)			          
 
     Faculty: Hentel / Dorfman  
     Anatomic Focus:	     
-    Biologic / Physiologic Focus: 
+    Biologic / Physiologic Focus: No "second session" on this date.
 				
 - Date: 9/14/15	Clinical Scenario : Neurodegenerative Diseases (AD)			         
 
@@ -21,10 +21,10 @@ Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea
     Biologic / Physiologic Focus: Women's Health (include some female GU and pregnancy)
     
 				
-- Date: 9/28/15	Clinical Scenario : Congenital Abnormality TBD			         
+- Date: 9/28/15	Clinical Scenario : GU Congential Abnormality with secondary complilcations			         
 
     Faculty: Renjen  
-    Anatomic Focus:	 Pediatric Issues    
+    Anatomic Focus:	 Embryology and Congential Defects    
     Biologic / Physiologic Focus: Normal and Abnormal Fetal Development
     
 				
@@ -42,7 +42,12 @@ Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea
     Biologic / Physiologic Focus:  Nutrition, Metabolism, Obesity, Metabolic Syndrome
     
 				
-- Date: 10/26/15				
+- Date: 10/26/15	Clinical Scenario : RA with Joint Replacement			         
+
+    Faculty: Bartolotta    
+    Anatomic Focus:	MSK Anatomy     
+    Biologic / Physiologic Focus:  Inflammation Across Multiple Anatomies and Disease Processes
+    				
 				
 - Date: 11/2/15	Clinical Scenario : Renal Stones, DDx Hematuria and UTI			         
 
@@ -58,7 +63,13 @@ Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea
     Biologic / Physiologic Focus: Cardiac Conductivity; Regulation of BP / P / VS
 
 				
-- Date: 11/16/15
+- Date: 11/16/15	Clinical Scenario : HIV - AIDS (or blood dyscrasia or marrow dysfunction TBD)			         
+
+    Faculty: TBA        
+    Anatomic Focus:	Hematopoetic System     
+    Biologic / Physiologic Focus: Circulating Cell Types and Their Functions
+
+			
 				
 - Date: 11/23/15	Clinical Scenario : Abdominal Pain - Appy			         
 
