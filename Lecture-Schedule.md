@@ -1,6 +1,7 @@
 ## Lectures				
 
-Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea				
+Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea. Note that the exact topics and order are 
+subject to change.				
 				
 - Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease (Dorfman); Multi-system Trauma (Hentel)			          
 
