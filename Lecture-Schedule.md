@@ -3,63 +3,63 @@
 Reminder: lectures meet on Monday 4:30p-6:30p @ CornellTech in Chelsea. Note that the exact topics and order are 
 subject to change.				
 				
-- Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease (Dorfman); Multi-system Trauma (Hentel)			          
+- Date: 8/31/15	Clinical Scenario : Course Intro / Systems Approach to Health and Disease (Dr. Dorfman); Multi-system Trauma (Dr. Hentel)			          
 
-    Faculty: Hentel / Dorfman  
-    Anatomic Focus:	     
+    Faculty: Dr. Hentel / Dr. Dorfman  
+    Anatomic Focus: N/A	     
     Biologic / Physiologic Focus: No "second session" on this date.
 				
 - Date: 9/14/15	Clinical Scenario : Neurodegenerative Diseases (AD)			         
 
-    Faculty: Chiang    
+    Faculty: Dr. Chiang    
     Anatomic Focus: Neuroanatomy	     
     Biologic / Physiologic Focus: Network Functions; Function and Anatomy
 				
 - Date: 9/21/15	Clinical Scenario : Breast Cancer with Mets			         
 
-    Faculty: Arleo    
+    Faculty: Dr. Arleo    
     Anatomic Focus:	 Female GU Anatomy    
     Biologic / Physiologic Focus: Women's Health (include some female GU and pregnancy)
     
 				
 - Date: 9/28/15	Clinical Scenario : GU Congential Abnormality with secondary complilcations			         
 
-    Faculty: Renjen  
+    Faculty: Dr. Renjen  
     Anatomic Focus:	 Embryology and Congential Defects    
     Biologic / Physiologic Focus: Normal and Abnormal Fetal Development
     
 				
 - Date: 10/5/15	Clinical Scenario : COPD w/ Stage 1A Lung Cancer / Screening			         
 
-    Faculty: Gruden    
+    Faculty: Dr. Gruden    
     Anatomic Focus:	Pulmonary Anatomy     
     Biologic / Physiologic Focus: Life Cycle of the Cell and Disorders Thereof
     
 				
 - Date: 10/19/15	Clinical Scenario : Diabetic with Multisystem Failure			         
 
-    Faculty: Kovanlikaya    
+    Faculty: Dr. Kovanlikaya    
     Anatomic Focus:	Endocrine System     
     Biologic / Physiologic Focus:  Nutrition, Metabolism, Obesity, Metabolic Syndrome
     
 				
 - Date: 10/26/15	Clinical Scenario : RA with Joint Replacement			         
 
-    Faculty: Bartolotta    
+    Faculty: Dr. Bartolotta    
     Anatomic Focus:	MSK Anatomy     
     Biologic / Physiologic Focus:  Inflammation Across Multiple Anatomies and Disease Processes
     				
 				
 - Date: 11/2/15	Clinical Scenario : Renal Stones, DDx Hematuria and UTI			         
 
-    Faculty: Wehrli    
+    Faculty: Dr. Wehrli    
     Anatomic Focus:	GU Anatomy     
     Biologic / Physiologic Focus: Infection - Bugs & Viruses
     
 				
 - Date: 11/9/15	Clinical Scenario : MI in Vasculopath			         
 
-    Faculty: Legasto        
+    Faculty: Dr. Legasto        
     Anatomic Focus:	CV Anatomy     
     Biologic / Physiologic Focus: Cardiac Conductivity; Regulation of BP / P / VS
 
@@ -74,7 +74,7 @@ subject to change.
 				
 - Date: 11/23/15	Clinical Scenario : Abdominal Pain - Appy			         
 
-    Faculty: Belfi        
+    Faculty: Dr. Belfi        
     Anatomic Focus:	GI Anatomy     
     Biologic / Physiologic Focus: Types of Non-Circulatory Cells & Their Organization (Endo, Epi, Meso, etc)
 
@@ -83,5 +83,5 @@ subject to change.
 - Date: 11/30/15	Clinical Scenario : Project Presentations		         
 
     Faculty: Students        
-    Anatomic Focus:	 DNA	    
-    Biologic / Physiologic Focus: DNA
+    Anatomic Focus:	 N/A
+    Biologic / Physiologic Focus: N/A
