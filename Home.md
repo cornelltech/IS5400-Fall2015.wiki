@@ -27,7 +27,7 @@ Note that these physicians are generously donating their time to Cornell Tech, a
 
 IS5400 meets weekly on Mondays from 4:30 to 6:30 in the afternoon, with a short break in the middle. The first class session will be on 8/31/15. Note that due to Cornell holidays there is no class on 9/7 or 10/12. Informal office hours will be held after class ends, and formal ones will be added shortly.
 
-There will be regular homework assignments, as well as a free-form final project that the students. There are no exams. Note that most assignments will be done in student teams, usually with 2 students. Assignments and grading will be handled via [CMS](https://cms.csuglab.cornell.edu)
+There will be regular homework assignments, as well as a free-form final project that the students. There are no exams. Note that most assignments will be done in student teams, usually with 2 students. Assignments and grading will be handled via [CMS](https://cms.csuglab.cornell.edu). For more details see: [Assignments and Grading](https://github.com/cornelltech/IS5400-Fall2015/wiki/Assignments-and-Grading).
 
 We adhere to the Cornell [Code of Academic Integrity](http://cuinfo.cornell.edu/aic.cfm): all submitted work is assumed to be the independent work of a student/student team. If you have any concerns about this be sure to reach out to Professor Zabih before submitting your work.
 
