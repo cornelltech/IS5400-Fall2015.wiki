@@ -12,11 +12,13 @@ This course will cover common medical terminology, an overview of anatomy and pa
 * Ramin Zabih, rdz@cs.cornell.edu, is the official instructor and has overall responsibility
 * Shy Shoham, sshoham@bm.technion.ac.il, is the co-instructor
 
-**Physician instructors**: The lectures will be given by the following physicians or their colleagues:
+**Physician instructors**: The lectures will be given by the following physicians or their colleagues: 
 * Lily Belfi, MD
 * Gary Dorfman, MD
 * Keith Hentel, MD
 * George Shih, MD
+
+Note that these physicians are generously donating their time to Cornell Tech, and are happy to answer questions about the content of the course. However, questions about anything else (including grades, due dates, etc.) can only be answered by Professor Zabih.
 
 **Teaching assistant**:
 * Akshay Bhat, aub3@cornell.edu
