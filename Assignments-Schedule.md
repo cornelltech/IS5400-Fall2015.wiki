@@ -1,18 +1,20 @@
-# Projects and Homeworks
+# Projects and Homework
+
+Note that exact due dates are subject to change.
 
 #### Project fair:  
-Physicians propose projects and talk to students will be after class on 21st Sept
+Physicians propose projects and talk to students. This will be held after class on 21st Sept
 
 #### Homework 1:  
-Pairs of students to present a summary of diagnosis options for a particular variant of cancer. The students will present this in class on 5th Oct.
+Pairs of students will present a summary of diagnosis options for a particular variant of cancer. The students will present this in class on 5th Oct.
 
-#### Project checkpoint 
+#### Final Project checkpoint 1
 19th Oct (Graded Pass / Fail)
 
 #### Homework 2: 
-Pairs of students to critique a popular press article, beginning by reading the research article being described. Presentation is as for HW1, due on 2nd November
+Pairs of students will critique a popular press article, beginning by reading the research article being described. Presentation is as for HW1, due on 2nd November
 
-#### Project checkpoint 
+#### Final Project checkpoint 2
 16th Nov (Graded Pass / Fail)
 
 #### Homework 3: 
