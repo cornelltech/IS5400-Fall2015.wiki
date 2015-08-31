@@ -64,9 +64,9 @@ subject to change.
     Biologic / Physiologic Focus: Cardiac Conductivity; Regulation of BP / P / VS
 
 				
-- Date: 11/16/15	Clinical Scenario : HIV - AIDS (or blood dyscrasia or marrow dysfunction TBD)			         
+- Date: 11/16/15	Clinical Scenario : Multiple Myeloma			         
 
-    Faculty: TBA        
+    Faculty: Dr. Mennitt        
     Anatomic Focus:	Hematopoetic System     
     Biologic / Physiologic Focus: Circulating Cell Types and Their Functions
 
