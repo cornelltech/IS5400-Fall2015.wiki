@@ -33,4 +33,4 @@ We adhere to the Cornell [Code of Academic Integrity](http://cuinfo.cornell.edu/
 
 ## Topics
 
-A partial list of the main topics include: the cardiovascular & pulmonary systems, the endocrine system, the gastrointestinal system, hematology, the nervous system, and pediatric issues. The lecture schedule is [here](https://github.com/cornelltech/IS5400-Fall2015/wiki/Lecture-Schedule)
+A partial list of the main topics include: the cardiovascular & pulmonary systems, the endocrine system, the gastrointestinal system, hematology, the nervous system, and pediatric issues. The lecture schedule is [here](https://github.com/cornelltech/IS5400-Fall2015/wiki/Lecture-Schedule).
