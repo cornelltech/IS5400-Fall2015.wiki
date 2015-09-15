@@ -18,6 +18,7 @@ subject to change.
     Faculty: Dr. Chiang    
     Anatomic Focus: Neuroanatomy	     
     Biologic / Physiologic Focus: Network Functions; Function and Anatomy
+    Presentation: [Neurodegenerative Diseases](https://www.dropbox.com/s/v7jelfvx3p94avp/Neuro.pdf?dl=0)      
 				
 - Date: 9/21/15	Clinical Scenario : Breast Cancer with Mets			         
 
