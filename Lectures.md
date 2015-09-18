@@ -8,9 +8,9 @@ subject to change.
     Faculty: Dr. Hentel / Dr. Dorfman  
     Anatomic Focus: N/A	     
     Biologic / Physiologic Focus: No "second session" on this date.        
-    Presentation: [Course overview by Prof. Zabih](https://www.dropbox.com/s/cp3y4yznvxxmqbm/Overview.pdf?dl=0)      
-    Presentation: [Introduction by Dr. Dorfman](https://www.dropbox.com/s/cd5y2i9wc362ofp/Introduction.pdf?dl=0)
-    Presentation: [Trauma by Dr. Hentel](https://www.dropbox.com/s/ookm5yf5auyxzev/Trauma.pdf?dl=0)     				
+    Presentation: [Course overview by Prof. Zabih.](https://www.dropbox.com/s/cp3y4yznvxxmqbm/Overview.pdf?dl=0)      
+    Presentation: [Introduction by Dr. Dorfman.](https://www.dropbox.com/s/cd5y2i9wc362ofp/Introduction.pdf?dl=0)
+    Presentation: [Trauma by Dr. Hentel.](https://www.dropbox.com/s/ookm5yf5auyxzev/Trauma.pdf?dl=0)     				
 
       
 - Date: 9/14/15	Clinical Scenario : Neurodegenerative Diseases (AD)			         
