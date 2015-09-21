@@ -6,11 +6,11 @@ Here are some ideas suggested by our physician instructors.
 
 One broad idea is to look at various available data sets and figure out what computationally interesting questions could arise from them. To that end, here are a few such data sets.
 
-https://health.data.ny.gov/Health/Hospital-Inpatient-Discharges-SPARCS-De-Identified/u4ud-w55t
-https://health.data.ny.gov/
-http://www.dshs.state.tx.us/THCIC/Hospitals/Download.shtm
-https://github.com/ImagingInformatics/hackathon-dataset
-http://www.cancerimagingarchive.net/
+* https://health.data.ny.gov/Health/Hospital-Inpatient-Discharges-SPARCS-De-Identified/u4ud-w55t
+* https://health.data.ny.gov/
+* http://www.dshs.state.tx.us/THCIC/Hospitals/Download.shtm
+* https://github.com/ImagingInformatics/hackathon-dataset
+* http://www.cancerimagingarchive.net/
 
 We also have about 100 anonymized DICOM images available, see Professor Zabih or Dr. Shih if you are interested.
 
