@@ -46,3 +46,11 @@ Creation of a novel medical search engine/algorithm.
 We can come up with a de-identified dataset.
 display 3 most recent relevant articles
 display 3 most relevant review articles
+
+***
+
+Using the DICOM data set:
+A)  Come up with an algorithm to sort the image datasets (not using the DICOM header) as to modality and anatomy (i.e., using feature recognition to determine MRI, CT, etc. and brain, head/neck, chest, abdomen, etc.).
+B) For a subset of images find and determine volume of an organ or structure (e.g., brain - locate and determine the volume of the lateral ventricles; abdomen - locate and determine the volume of the liver or each kidney)
+C) For a subset of images create an anatomy teaching tool that will name the organ when a cursor is placed in the organ
+D) For a subset of images, in c/w a radiologist create a reporting tool that will highlight an abnormality (or normal measurement) as contained within the text of a report (e.g., the report states that the gallbladder has a certain measurement, when the reader hits the url in the report, the gallbladder is highlighted and the measurement appears on the image; the report states that there is hippocampal atrophy, the link in the report highlights the hippocampus and the hippocampal volume as predetermined is displayed on the image).
