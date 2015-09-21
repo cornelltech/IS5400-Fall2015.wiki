@@ -2,7 +2,7 @@ Here are some ideas suggested by our physician instructors.
 
 ***
 
-**Data sets**
+### Data sets
 
 One broad idea is to look at various available data sets and figure out what computationally interesting questions could arise from them. To that end, here are a few such data sets.
 
@@ -14,9 +14,7 @@ http://www.cancerimagingarchive.net/
 
 We also have about 100 anonymized DICOM images available, see Professor Zabih or Dr. Shih if you are interested.
 
-**Ideas**
-
-***
+### Ideas
 
 Using any of the content from the talks (past or future), pick one disease / condition that was discussed and create a prototype of a mobile app to help either the doctor or patient (or both) treat or manage the disease.  This could be pretty broad and involve managing logistics of disease, etc. Here's an example of what a prototype might look like: https://projects.invisionapp.com/share/P33O728AR
 
@@ -41,11 +39,10 @@ Creation of a basic Dicom analytics tool (possible use cases below)
 
 *** 
 
-Creation of a novel medical search engine/algorithm.
-- e.g. a search engine that could search pubmed based on a combination of CPT code and ICD-10 code (or ICD-9 code)
-We can come up with a de-identified dataset.
-display 3 most recent relevant articles
-display 3 most relevant review articles
+Creation of a novel medical search engine/algorithm: e.g. a search engine that could search pubmed based on a combination of CPT code and ICD-10 code (or ICD-9 code)
+We can come up with a de-identified dataset. Example capabilities:
+- display 3 most recent relevant articles
+- display 3 most relevant review articles
 
 ***
 
