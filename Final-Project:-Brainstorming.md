@@ -16,6 +16,10 @@ We also have about 100 anonymized DICOM images available, see Professor Zabih or
 
 ### Ideas
 
+Below are a number of ideas suggested by Dr. Dorfman, Hentel and Shih.
+
+***
+
 Using any of the content from the talks (past or future), pick one disease / condition that was discussed and create a prototype of a mobile app to help either the doctor or patient (or both) treat or manage the disease.  This could be pretty broad and involve managing logistics of disease, etc. Here's an example of what a prototype might look like: https://projects.invisionapp.com/share/P33O728AR
 
 Examples:
