@@ -7,6 +7,8 @@ Physicians propose projects and talk to students. This will be held after class 
 
 #### Homework 1:  
 Pairs of students will present a summary of diagnosis options for a particular variant of cancer. The students will present this in class on 5th Oct.
+
+
 Assignment description:[Description and Group Sign up link](https://www.dropbox.com/s/0d8hi2x92o7k55i/Homework1.pdf?dl=0)
 
 #### Final Project checkpoint 1
