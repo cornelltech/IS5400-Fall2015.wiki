@@ -9,7 +9,7 @@ Physicians propose projects and talk to students. This will be held after class 
 Pairs of students will present a summary of diagnosis options for a particular variant of cancer. The students will present this in class on 5th Oct.
 
 
-Assignment description:[Description](https://www.dropbox.com/s/0d8hi2x92o7k55i/Homework1.pdf?dl=0)[Group Sign up link](https://docs.google.com/document/d/1YNLoGDCyuDEi5fTw4zIYECfwxWC-XGFbyjgiOUaquRQ/edit)
+Assignment description:[Description](https://www.dropbox.com/s/0d8hi2x92o7k55i/Homework1.pdf?dl=0) and [Group Sign up link](https://docs.google.com/document/d/1YNLoGDCyuDEi5fTw4zIYECfwxWC-XGFbyjgiOUaquRQ/edit)
 
 #### Final Project checkpoint 1
 19th Oct (Graded Pass / Fail)
