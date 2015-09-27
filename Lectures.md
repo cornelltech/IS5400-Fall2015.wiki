@@ -21,8 +21,7 @@ subject to change.
     Anatomic Focus: Neuroanatomy	     
     Biologic / Physiologic Focus: Network Functions; Function and Anatomy. 
     Presentation: [Neurodegenerative Diseases](https://www.dropbox.com/s/v7jelfvx3p94avp/Neuro.pdf?dl=0)         
-    Presentation: [Active Learning session](https://www.dropbox.com/s/km6h7l7u1iyn2x4/ActLearn2.pdf?dl=0)
-
+    Presentation: [Active Learning session](https://www.dropbox.com/s/an3vyc1syklrnyd/ActLearn1.pdf?dl=0)
 			
 - Date: 9/21/15	Clinical Scenario : Breast Cancer with Mets			         
 
@@ -30,7 +29,7 @@ subject to change.
     Anatomic Focus:	 Female GU Anatomy    
     Biologic / Physiologic Focus: Women's Health (include some female GU and pregnancy)
     Presentation: [Breast Cancer](https://www.dropbox.com/s/1nl38c5u8yklr35/BreastCancer.pdf?dl=0)               
-    Presentation: [Active Learning session](https://www.dropbox.com/s/an3vyc1syklrnyd/ActLearn1.pdf?dl=0)
+    Presentation: [Active Learning session](https://www.dropbox.com/s/km6h7l7u1iyn2x4/ActLearn2.pdf?dl=0)
 				
 - Date: 9/28/15	Clinical Scenario : GU Congential Abnormality with secondary complilcations			         
 
