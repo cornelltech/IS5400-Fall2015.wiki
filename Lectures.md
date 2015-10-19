@@ -35,8 +35,12 @@ subject to change.
     Anatomic Focus:	 Embryology and Congential Defects    
     Biologic / Physiologic Focus: Normal and Abnormal Fetal Development
     
+- Date: 10/5/15 Clinical Scenario : Multiple Myeloma			         
+    Faculty: Dr. Hentel        
+    Anatomic Focus: Hematopoetic System     
+    Biologic / Physiologic Focus: Circulating Cell Types and Their Functions
 				
-- Date: 10/5/15	Clinical Scenario : COPD w/ Stage 1A Lung Cancer / Screening			         
+- Date: <to be rescheduled> Clinical Scenario : COPD w/ Stage 1A Lung Cancer / Screening			         
 
     Faculty: Dr. Gruden    
     Anatomic Focus:	Pulmonary Anatomy     
