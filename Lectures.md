@@ -32,18 +32,20 @@ subject to change.
 - Date: 9/28/15	Clinical Scenario : GU Congential Abnormality with secondary complications			         
 
     Faculty: Dr. Renjen  
-    Anatomic Focus:	 Embryology and Congential Defects    
+    Anatomic Focus Embryology and Congential Defects    
     Biologic / Physiologic Focus: Normal and Abnormal Fetal Development
+    * Presentation: [Embryology]()
     
 - Date: 10/5/15 Clinical Scenario : Multiple Myeloma			         
     Faculty: Dr. Hentel        
     Anatomic Focus: Hematopoetic System     
     Biologic / Physiologic Focus: Circulating Cell Types and Their Functions
-				
-- Date: <to be rescheduled> Clinical Scenario : COPD w/ Stage 1A Lung Cancer / Screening			         
+    * Presentation: [Circulating Cell Types](https://www.dropbox.com/s/cedysloq5jo7c02/Circulating.pptx?dl=0)
 
-    Faculty: Dr. Gruden    
-    Anatomic Focus:	Pulmonary Anatomy     
+			
+- Date: 10/26/15  Clinical Scenario : COPD w/ Stage 1A Lung Cancer / Screening			         
+    Faculty: Dr.    
+    Anatomic Focus Pulmonary Anatomy     
     Biologic / Physiologic Focus: Life Cycle of the Cell and Disorders Thereof
     
 				
@@ -55,7 +57,6 @@ subject to change.
     
 				
 - Date: 10/26/15	Clinical Scenario : RA with Joint Replacement			         
-
     Faculty: Dr. Bartolotta    
     Anatomic Focus:	MSK Anatomy     
     Biologic / Physiologic Focus:  Inflammation Across Multiple Anatomies and Disease Processes
@@ -76,7 +77,6 @@ subject to change.
 
 				
 - Date: 11/16/15	Clinical Scenario : Multiple Myeloma			         
-
     Faculty: Dr. Mennitt        
     Anatomic Focus:	Hematopoetic System     
     Biologic / Physiologic Focus: Circulating Cell Types and Their Functions
